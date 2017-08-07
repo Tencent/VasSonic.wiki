@@ -31,5 +31,5 @@ VasSonic中间层在用户第一次打开页面后，会将页面内容缓存到
 **5.预加载：**
 支持后台通过push或者页面通过JSAPI等方式来做到VasSonic预加载，提前把页面内容缓存到本地，整个过程无缝连接，让页面秒开体验！
 
-[1]: https://github.com/Tencent/VasSonic/blob/master/article/20170705120005424.gif
-[2]: https://github.com/Tencent/VasSonic/blob/master/article/20170705120029897.gif
+[1]: https://github.com/Tencent/VasSonic/blob/master/assets/20170705120005424.gif
+[2]: https://github.com/Tencent/VasSonic/blob/master/assets/20170705120029897.gif
