@@ -10,3 +10,5 @@
 [Android Sonic Standard模式实现原理](https://github.com/Tencent/VasSonic/blob/master/sonic-android/docs/Sonic%20Standard%E6%A8%A1%E5%BC%8F%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86.md)
 
 [iOS 终端实现原理](https://github.com/Tencent/VasSonic/blob/master/sonic-iOS/docs/iOS%E7%BB%88%E7%AB%AF%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86.md)
+
+[QQ移动页面框架优化实践](http://pstatic.geekbang.org/pdf/593b7cecd6ce2.pdf?e=1502153182&token=eHNJKRTldoRsUX0uCP9M3icEhpbyh3VF9Nrk5UPM:jlSjgKU5XsqTL22ZsfpktLKLdCA=)
