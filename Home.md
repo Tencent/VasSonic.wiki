@@ -30,3 +30,14 @@ Sonic框架来自腾讯VAS团队超过一年的优化提速总结，它是一整
 
 [1]: https://github.com/Tencent/VasSonic/blob/master/assets/20170705120005424.gif
 [2]: https://github.com/Tencent/VasSonic/blob/master/assets/20170705120029897.gif
+
+
+## 接入指引
+
+[Android端接入](https://github.com/Tencent/VasSonic/blob/master/sonic-android/README.md)
+
+[iOS端接入](https://github.com/Tencent/VasSonic/blob/master/sonic-iOS/README.md)
+
+[后端接入-Nodejs](https://github.com/Tencent/VasSonic/blob/master/sonic-nodejs/README.md)
+
+[后端接入-PHP](https://github.com/Tencent/VasSonic/blob/master/sonic-php/README.md)
