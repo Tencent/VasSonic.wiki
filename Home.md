@@ -47,6 +47,8 @@ Sonic框架来自腾讯VAS团队超过一年的优化提速总结，它是一整
 
 [FAQ-iOS版本](https://github.com/Tencent/VasSonic/wiki/FAQ-iOS)
 
+[FAQ-Java后端版本](https://github.com/Tencent/VasSonic/wiki/FAQ-%E5%90%8E%E5%8F%B0(Java))
+
 ## 实现原理
 [Android Sonic Quick模式实现原理](https://github.com/Tencent/VasSonic/blob/master/sonic-android/docs/Sonic%20Quick%E6%A8%A1%E5%BC%8F%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86.md)
 
