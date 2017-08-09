@@ -3,6 +3,9 @@
 
 [FAQ-iOS版本](https://github.com/Tencent/VasSonic/wiki/FAQ-iOS)
 
+[FAQ-Java后端版本](https://github.com/Tencent/VasSonic/wiki/FAQ-%E5%90%8E%E5%8F%B0(Java))
+
+
 ## 接入
 [终端接入指引-Android版本](https://github.com/Tencent/VasSonic/blob/master/sonic-android/docs/Sonic%E6%8E%A5%E5%85%A5%E6%8C%87%E5%BC%95.md)
 
