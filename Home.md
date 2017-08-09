@@ -34,10 +34,25 @@ Sonic框架来自腾讯VAS团队超过一年的优化提速总结，它是一整
 
 ## 接入指引
 
-[Android端接入](https://github.com/Tencent/VasSonic/blob/master/sonic-android/README.md)
+[Android端接入指引](https://github.com/Tencent/VasSonic/blob/master/sonic-android/README.md)
 
-[iOS端接入](https://github.com/Tencent/VasSonic/blob/master/sonic-iOS/README.md)
+[iOS端接入引用](https://github.com/Tencent/VasSonic/blob/master/sonic-iOS/README.md)
 
-[后端接入-Nodejs](https://github.com/Tencent/VasSonic/blob/master/sonic-nodejs/README.md)
+[后端接入指引-Nodejs](https://github.com/Tencent/VasSonic/blob/master/sonic-nodejs/README.md)
 
-[后端接入-PHP](https://github.com/Tencent/VasSonic/blob/master/sonic-php/README.md)
+[后端接入指引-PHP](https://github.com/Tencent/VasSonic/blob/master/sonic-php/README.md)
+
+## FAQ
+[FAQ-Android版本](https://github.com/Tencent/VasSonic/wiki/FAQ-Android)
+
+[FAQ-iOS版本](https://github.com/Tencent/VasSonic/wiki/FAQ-iOS)
+
+## 实现原理
+[Android Sonic Quick模式实现原理](https://github.com/Tencent/VasSonic/blob/master/sonic-android/docs/Sonic%20Quick%E6%A8%A1%E5%BC%8F%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86.md)
+
+[Android Sonic Standard模式实现原理](https://github.com/Tencent/VasSonic/blob/master/sonic-android/docs/Sonic%20Standard%E6%A8%A1%E5%BC%8F%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86.md)
+
+[iOS 终端实现原理](https://github.com/Tencent/VasSonic/blob/master/sonic-iOS/docs/iOS%E7%BB%88%E7%AB%AF%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86.md)
+
+## 文章
+[QQ移动页面框架优化实践-Part2](http://pstatic.geekbang.org/pdf/593b7cecd6ce2.pdf?e=1502153182&token=eHNJKRTldoRsUX0uCP9M3icEhpbyh3VF9Nrk5UPM:jlSjgKU5XsqTL22ZsfpktLKLdCA=)
