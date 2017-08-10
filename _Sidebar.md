@@ -7,6 +7,8 @@
 
 
 ## 接入
+[入门须知](https://github.com/Tencent/VasSonic/wiki/VasSonic%E5%85%A5%E9%97%A8%E9%A1%BB%E7%9F%A5)
+
 [终端接入指引-Android版本](https://github.com/Tencent/VasSonic/blob/master/sonic-android/docs/Sonic%E6%8E%A5%E5%85%A5%E6%8C%87%E5%BC%95.md)
 
 [终端接入指引-iOS版本](https://github.com/Tencent/VasSonic/blob/master/sonic-iOS/docs/%E7%BB%88%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%8C%87%E5%BC%95-iOS%E7%89%88%E6%9C%AC.md)
