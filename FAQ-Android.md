@@ -10,3 +10,7 @@
 
 ##  Q3:我们这边需要网页和原生交互，用了jsbridge，使用VasSonic，会有影响吗？
 ***不会有影响，*** 业务侧仅需要通过已有的jsbrige通道把Sonic的JSAPI调用传给SonicSession即可。
+
+##  Q4:Demo中出现crash[UnknownError("create session fail!")]，是什么原因？
+1) 在sonic设计中，仅支持同时执行一个相同sessionId的会话，详细原因参见 ([入门须知](https://github.com/Tencent/VasSonic/wiki/VasSonic%E5%85%A5%E9%97%A8%E9%A1%BB%E7%9F%A5))的sessionId部分;
+2) 在业务使用中遇到这种场景，可以对sonicSession进行判空逻辑，让业务回退到标准webview流程，走正常加载即可。
