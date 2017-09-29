@@ -14,3 +14,7 @@
 ##  Q4:Demo中出现crash[UnknownError("create session fail!")]，是什么原因？
 1) 在sonic设计中，仅支持同时执行一个相同sessionId的会话，详细原因参见 ([入门须知](https://github.com/Tencent/VasSonic/wiki/VasSonic%E5%85%A5%E9%97%A8%E9%A1%BB%E7%9F%A5))的sessionId部分;
 2) 在业务使用中遇到这种场景，可以对sonicSession进行判空逻辑，让业务回退到标准webview流程，走正常加载即可。
+
+## Q5:VasSonic与X5内核的关系？
+1) VasSonic是一个专注于提升首屏加载速度的框架，在WebView内核的上层，支持系统原生内核和TBS-X5内核;
+2) X5内核解决了Android系统WebView碎片化严重的问题，且进行了大量优化，目前手Q和微信都是有X5内核，VasSonic和X5内核搭配使用效果更佳。
