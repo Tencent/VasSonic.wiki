@@ -20,7 +20,7 @@
 
 [iOS 终端实现原理](https://github.com/Tencent/VasSonic/blob/master/sonic-iOS/docs/iOS%E7%BB%88%E7%AB%AF%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86.md)
 
-[Sonic 2.0 介绍](https://github.com/Tencent/VasSonic/blob/master/assets/Sonic2.0.md)
+[Sonic 2.0 新特性(LocalServer)介绍](https://github.com/Tencent/VasSonic/blob/master/assets/Sonic2.0.md)
 
 ## 文章
 [VasSonic演进优化历程](https://github.com/Tencent/VasSonic/blob/master/assets/sonic%E5%8F%91%E5%B1%95%E5%8E%86%E7%A8%8B.md)
