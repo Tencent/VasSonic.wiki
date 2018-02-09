@@ -24,6 +24,8 @@
 
 [Sonic 2.0 新特性(LocalServer)介绍](https://github.com/Tencent/VasSonic/blob/master/assets/Sonic2.0.md)
 
+[Sonic 3.0 新特性(子资源预下载)介绍](https://github.com/Tencent/VasSonic/blob/master/assets/VasSonic3.0_preload.md)
+
 ## 文章
 [VasSonic演进优化历程](https://github.com/Tencent/VasSonic/blob/master/assets/sonic%E5%8F%91%E5%B1%95%E5%8E%86%E7%A8%8B.md)
 
